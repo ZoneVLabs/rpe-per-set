@@ -1,0 +1,13 @@
+<resources>
+    <!-- How Garmin Connect shows the field's data: a chart of the RPE over the activity, and the average RPE and the
+         number of sets rated in the activity summary. Fields 1-3 (rpe_n, rpe_e, rpe_e2) are for apps reading the FIT. -->
+    <fitContributions>
+        <fitField id="0" displayInChart="true" sortOrder="0" precision="1"
+                  chartTitle="@Strings.ChartTitle" dataLabel="@Strings.RpeLabel" unitLabel="@Strings.RpeUnits"
+                  fillColor="#C6F135"/>
+        <fitField id="4" displayInActivitySummary="true" sortOrder="1" precision="1"
+                  dataLabel="@Strings.AvgLabel" unitLabel="@Strings.RpeUnits"/>
+        <fitField id="5" displayInActivitySummary="true" sortOrder="2" precision="0"
+                  dataLabel="@Strings.CountLabel" unitLabel="@Strings.CountUnits"/>
+    </fitContributions>
+</resources>

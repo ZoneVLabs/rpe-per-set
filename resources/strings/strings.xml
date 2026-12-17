@@ -1,0 +1,23 @@
+<resources>
+    <strings>
+        <string id="AppName">RPE per Set</string>
+        <!-- on the watch -->
+        <string id="EnterRpe">ENTER RPE</string>
+        <string id="LastSet">Last set</string>
+        <string id="SetN">Set</string>
+        <string id="SubSet">Sub-set</string>
+        <string id="Done">Done</string>
+        <string id="DuringSet">Can't enter RPE during a set</string>
+        <string id="OneField">RPE: use a 1-field screen</string>
+        <string id="Saved">Saved</string>
+        <string id="Rpe">RPE</string>
+        <string id="AfterSet">after a set</string>
+        <!-- in Garmin Connect -->
+        <string id="ChartTitle">RPE per set</string>
+        <string id="RpeLabel">RPE</string>
+        <string id="AvgLabel">Average RPE</string>
+        <string id="CountLabel">Sets rated</string>
+        <string id="RpeUnits"> </string>
+        <string id="CountUnits">sets</string>
+    </strings>
+</resources>

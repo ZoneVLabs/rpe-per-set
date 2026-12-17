@@ -1,0 +1,8 @@
+bin/
+tools/bin/
+*.iq
+*.prg
+developer_key*
+*.der
+*.pem
+.DS_Store
